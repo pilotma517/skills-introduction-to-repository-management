@@ -1,0 +1,13 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @pilotma517
+/src/backend/database.py      @pilotma517
+/src/backend/routers/auth.py  @pilotma517
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @pilotma517
+
+
+
+
+
+
